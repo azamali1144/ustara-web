@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USTARA Barber Co. | Haircuts, fades, beard and straight-razor shaves</title>
+  <meta name="description" content="USTARA Barber Co. Sharp. Every time. Haircuts, fades, beard trims and straight-razor shaves. See prices, book online or join the line from home.">
+  <meta name="theme-color" content="#17191E">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="USTARA Barber Co.">
+  <meta property="og:description" content="Sharp. Every time. Book your cut online.">
+  <meta property="og:image" content="img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json" id="ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "USTARA Barber Co.",
+    "slogan": "Sharp. Every time.",
+    "image": "img/og.png",
+    "priceRange": "Rs 200 - Rs 1,000",
+    "openingHours": "Mo-Su 10:00-22:00",
+    "address": { "@type": "PostalAddress", "addressCountry": "PK" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#services" data-t="skip">Skip to prices</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="USTARA Barber Co.">
+        <img id="logo" src="img/logo.svg" alt="" width="40" height="40">
+        <span><b id="brand-name">USTARA</b><small data-t="brandSub">BARBER CO.</small></span>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="#services" data-t="navServices">Prices</a>
+        <a href="#barbers" data-t="navBarbers">Barbers</a>
+        <a href="#gallery" data-t="navGallery">Gallery</a>
+        <a href="#visit" data-t="navVisit">Visit</a>
+      </nav>
+      <div class="actions">
+        <button id="lang" class="ghost" type="button" lang="ur">اردو</button>
+        <a class="btn small" href="app/" data-t="signIn">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow" data-t="eyebrow">Barber shop · Basement B1</p>
+          <h1><span id="hero-name">USTARA</span><br><span class="tag" id="tagline" data-t="tagline">Sharp. Every time.</span></h1>
+          <p class="lead" id="about" data-t="aboutDefault">Classic cuts, sharp fades and hot-towel straight-razor shaves by barbers who take their time. Book online, or join the line from home and walk in when it is your turn.</p>
+          <div class="cta">
+            <a class="btn" id="book" href="app/" data-t="bookNow">Book now</a>
+            <a class="btn outline" id="queue" href="app/" data-t="joinLine">Join the line</a>
+            <a class="btn wa" id="whatsapp" href="#visit" data-t="whatsapp">WhatsApp us</a>
+          </div>
+          <p class="live" id="live" hidden><span class="dot"></span><span id="live-text"></span></p>
+        </div>
+        <img class="hero-art" src="img/art-chair.svg" alt="" width="400" height="300">
+      </div>
+    </section>
+
+    <section class="offer" id="offer" hidden>
+      <div class="wrap"><p id="offer-text"></p></div>
+    </section>
+
+    <section id="services" class="block">
+      <div class="wrap">
+        <h2 data-t="servicesTitle">Services and prices</h2>
+        <p class="muted" data-t="servicesSub">Prices come straight from the shop, so they are always up to date.</p>
+        <ul class="services" id="service-list">
+          <li><span class="sv-name">Haircut</span><span class="sv-time">30 min</span><span class="sv-price">Rs 800</span></li>
+          <li><span class="sv-name">Fade</span><span class="sv-time">40 min</span><span class="sv-price">Rs 1,000</span></li>
+          <li><span class="sv-name">Beard trim</span><span class="sv-time">15 min</span><span class="sv-price">Rs 400</span></li>
+          <li><span class="sv-name">Straight-razor shave</span><span class="sv-time">20 min</span><span class="sv-price">Rs 500</span></li>
+          <li><span class="sv-name">Kids cut</span><span class="sv-time">25 min</span><span class="sv-price">Rs 600</span></li>
+          <li><span class="sv-name">Hot towel</span><span class="sv-time">10 min</span><span class="sv-price">Rs 200</span></li>
+        </ul>
+        <div class="extras">
+          <article class="card">
+            <h3 data-t="memberTitle">Monthly membership</h3>
+            <p data-t="memberText">USTARA Monthly: 2 cuts and unlimited beard trims for Rs 2,500. Monthly Plus: 4 cuts for Rs 4,500.</p>
+          </article>
+          <article class="card">
+            <h3 data-t="groomTitle">Groom and event packages</h3>
+            <p data-t="groomText">Haircut, straight-razor shave, facial, hot towel and styling for the groom, plus cuts for his brothers and friends. Ask for a quote in the app.</p>
+          </article>
+          <article class="card">
+            <h3 data-t="rewardTitle">Free cut rewards</h3>
+            <p data-t="rewardText">Every visit earns a stamp. Ten stamps and the next cut is on us. Refer a friend and you both get credit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="barbers" class="block alt">
+      <div class="wrap">
+        <h2 data-t="barbersTitle">Our barbers</h2>
+        <div class="barbers" id="barber-list">
+          <article class="barber"><div class="ph">1</div><h3 data-t="chairN" data-n="1">Chair 1</h3></article>
+          <article class="barber"><div class="ph">2</div><h3 data-t="chairN" data-n="2">Chair 2</h3></article>
+          <article class="barber"><div class="ph">3</div><h3 data-t="chairN" data-n="3">Chair 3</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="block">
+      <div class="wrap">
+        <h2 data-t="galleryTitle">Gallery</h2>
+        <div class="gallery" id="gallery-list">
+          <img src="img/art-chair.svg" alt="Brass arched mirror and barber chair" loading="lazy" width="400" height="300">
+          <img src="img/art-razor.svg" alt="Straight razor" loading="lazy" width="400" height="300">
+          <img src="img/art-pole.svg" alt="USTARA sign" loading="lazy" width="400" height="300">
+          <img src="img/art-towel.svg" alt="Hot towel" loading="lazy" width="400" height="300">
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="block alt" hidden>
+      <div class="wrap">
+        <h2 data-t="reviewsTitle">What clients say</h2>
+        <div class="reviews" id="review-list"></div>
+        <p><a id="google-review" class="btn outline" href="#" hidden data-t="reviewGoogle">Review us on Google</a></p>
+      </div>
+    </section>
+
+    <section id="visit" class="block">
+      <div class="wrap visit">
+        <div>
+          <h2 data-t="visitTitle">Visit us</h2>
+          <p id="address" data-t="addressDefault">Basement B1, corner shop. Down the stairs and along the gallery.</p>
+          <p id="directions" class="muted"></p>
+          <p><b data-t="hours">Open every day</b> <span id="hours" dir="ltr">10 am to 10 pm</span></p>
+          <p class="contact">
+            <a id="map" class="btn outline" href="#" hidden data-t="map">Open in Google Maps</a>
+            <a id="call" class="btn outline" href="#" hidden data-t="call">Call</a>
+          </p>
+          <p class="social" id="social"></p>
+        </div>
+        <div class="card app">
+          <h3 data-t="appTitle">Get the USTARA app</h3>
+          <p data-t="appText">Book in seconds, see your stamps and free cuts, and talk to the app in Urdu or English.</p>
+          <a class="btn" id="apk" href="https://github.com/azamali1144/ustara-app/releases/latest/download/ustara.apk" data-t="android">Download for Android</a>
+          <p class="muted small" data-t="appWeb">No app? Book in your browser with the same account.</p>
+          <a class="btn outline" href="app/" data-t="openPortal">Open the web portal</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><b id="foot-name">USTARA Barber Co.</b> · <span data-t="tagline">Sharp. Every time.</span></p>
+      <p class="muted small">© <span id="year">2026</span> · <a href="app/" data-t="ownerLogin">Owner sign in</a></p>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Straight razor on a walnut counter">
+  <rect width="400" height="300" fill="#F4EFE6"/>
+  <rect y="190" width="400" height="110" fill="#5a3d26"/>
+  <path d="M0 210h400M0 240h400M0 270h400" stroke="#4a3220" stroke-width="3"/>
+  <g transform="rotate(-12 200 160)">
+    <path d="M70 150 h170 a10 10 0 0 1 10 10 v8 a10 10 0 0 1 -10 10 h-150 l-20 -12 z" fill="#d9d4cb" stroke="#17191E" stroke-width="3"/>
+    <path d="M90 172 h150" stroke="#8A6A2B" stroke-width="3"/>
+    <rect x="250" y="152" width="90" height="24" rx="12" fill="#17191E"/>
+    <circle cx="258" cy="164" r="5" fill="#C9A45C"/>
+  </g>
+  <text x="200" y="80" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="30" letter-spacing="6" fill="#17191E">SHARP.</text>
+  <text x="200" y="112" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="18" letter-spacing="5" fill="#8A6A2B">EVERY TIME.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Brass barber pole and USTARA sign">
+  <rect width="400" height="300" fill="#8A6A2B"/>
+  <rect x="40" y="40" width="200" height="220" rx="8" fill="#17191E"/>
+  <text x="140" y="140" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="34" letter-spacing="4" fill="#C9A45C">USTARA</text>
+  <text x="140" y="172" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="4" fill="#F4EFE6">BARBER CO. · B1</text>
+  <rect x="290" y="30" width="44" height="240" rx="22" fill="#F4EFE6"/>
+  <clipPath id="p"><rect x="290" y="50" width="44" height="200"/></clipPath>
+  <g clip-path="url(#p)" stroke="#17191E" stroke-width="12">
+    <path d="M280 60l60 -30M280 100l60 -30M280 140l60 -30M280 180l60 -30M280 220l60 -30M280 260l60 -30M280 300l60 -30"/>
+  </g>
+  <rect x="284" y="24" width="56" height="20" rx="8" fill="#C9A45C"/>
+  <rect x="284" y="256" width="56" height="20" rx="8" fill="#C9A45C"/>
+</svg>

@@ -1,0 +1,70 @@
+# Builds the website and the web portal and puts them on Firebase Hosting
+# (free address: https://<project-id>.web.app).
+#
+# - Website: site/ (plain HTML, fast on cheap phones, readable by Google)
+# - Portal:  /app/ = the USTARA app (github.com/azamali1144/ustara-app, main)
+#            built for the web, customers and the owner only
+#
+# Without the Firebase secrets it still builds (sample data) and keeps the
+# result as a downloadable artifact, but does not deploy.
+name: Build and deploy
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  workflow_dispatch:
+  # Picks up the latest app every night (2 am Pakistan time).
+  schedule:
+    - cron: "0 21 * * *"
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: "3.50.3"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+      FIREBASE_API_KEY: ${{ secrets.FIREBASE_API_KEY }}
+      FIREBASE_SENDER_ID: ${{ secrets.FIREBASE_SENDER_ID }}
+      FIREBASE_STORAGE_BUCKET: ${{ secrets.FIREBASE_STORAGE_BUCKET }}
+      FIREBASE_WEB_APP_ID: ${{ secrets.FIREBASE_WEB_APP_ID }}
+      FIREBASE_AUTH_DOMAIN: ${{ secrets.FIREBASE_AUTH_DOMAIN }}
+      SITE_URL: ${{ vars.SITE_URL }}
+      CAN_DEPLOY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' && secrets.FIREBASE_PROJECT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: azamali1144/ustara-app
+          ref: main
+          path: app-src
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Check the website script
+        run: node --check site/app.js
+      - name: Build website and portal
+        run: APP_DIR=app-src scripts/build.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ustara-web
+          path: public
+          retention-days: 14
+      - name: Deploy to Firebase Hosting
+        if: env.CAN_DEPLOY == 'true' && github.ref == 'refs/heads/main'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: ${{ secrets.FIREBASE_PROJECT_ID }}
+          channelId: live
+      - name: Not deployed
+        if: env.CAN_DEPLOY != 'true'
+        run: echo "::notice::Built with sample data. Add the Firebase secrets (README) to deploy to https://<project-id>.web.app"
