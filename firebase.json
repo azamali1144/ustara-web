@@ -5,8 +5,10 @@
     "trailingSlash": false,
     "ignore": ["firebase.json", "**/.*"],
     "redirects": [
-      { "source": "/owner{,/**}", "destination": "/app/", "type": 301 },
-      { "source": "/my{,/**}", "destination": "/app/", "type": 301 }
+      { "source": "/owner", "destination": "/app/", "type": 301 },
+      { "source": "/owner/**", "destination": "/app/", "type": 301 },
+      { "source": "/my", "destination": "/app/", "type": 301 },
+      { "source": "/my/**", "destination": "/app/", "type": 301 }
     ],
     "rewrites": [{ "source": "/app/**", "destination": "/app/index.html" }],
     "headers": [
