@@ -44,7 +44,7 @@ Do the Firebase steps in ustara-app `docs/SETUP.md` first (project, server deplo
    | `FIREBASE_WEB_APP_ID` | the `appId` from step 1 |
    | `FIREBASE_SERVICE_ACCOUNT` | the whole JSON key file from step 4 |
 
-6. Actions tab > Build and deploy > **Run workflow**. A few minutes later the site is at `https://<project-id>.web.app` and the portal at `https://<project-id>.web.app/app/`.
+6. Actions tab > Build and deploy > **Run workflow**. A few minutes later the site is at `https://<project-id>.web.app` and the portal at `https://<project-id>.web.app/app/` (`/owner` and `/my` also lead there; the app opens the right mode for the signed-in phone).
 7. Put that link in your Instagram bio, WhatsApp Business profile and Google Business Profile, and set `WEB_PORTAL_URL` in ustara-app `functions/.env` so the nightly email has an "Open the owner portal" button.
 
 Without the secrets the workflow still builds (sample data) and keeps the result under the run's Artifacts, but does not deploy.
