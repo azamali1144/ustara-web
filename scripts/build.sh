@@ -48,7 +48,8 @@ fi
     --dart-define=FIREBASE_SENDER_ID="${FIREBASE_SENDER_ID:-}" \
     --dart-define=FIREBASE_STORAGE_BUCKET="${FIREBASE_STORAGE_BUCKET:-}" \
     --dart-define=FIREBASE_WEB_APP_ID="${FIREBASE_WEB_APP_ID:-}" \
-    --dart-define=FIREBASE_AUTH_DOMAIN="${FIREBASE_AUTH_DOMAIN:-}"
+    --dart-define=FIREBASE_AUTH_DOMAIN="${FIREBASE_AUTH_DOMAIN:-}" \
+    --dart-define=API_URL="${API_URL:-https://ustara-barber-api.netlify.app}"
 )
 cp -R "$APP_DIR/build/web" public/app
 echo "Built public/ (website + /app/ portal)"

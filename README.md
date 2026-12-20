@@ -27,7 +27,7 @@ Everything uses the same Firebase project, data and rules as the phone app (repo
 
 ## Going live (one time, about 15 minutes)
 
-Do the Firebase steps in ustara-app `docs/SETUP.md` first (project, server deploy). Then:
+Everything here is free: Firebase **Spark** plan (never Blaze) and the USTARA server on Netlify's free plan. Do steps 1 to 4 in ustara-app `docs/SETUP.md` first (Firebase project, Netlify server, SMS phone). Then:
 
 1. Firebase console > Project settings > General > Your apps > **Add app > Web**. Name it "USTARA web". Copy the `appId` (looks like `1:123:web:abc`).
 2. Firebase console > **Hosting** > Get started (just click through; the workflow does the deploy).
@@ -40,18 +40,19 @@ Do the Firebase steps in ustara-app `docs/SETUP.md` first (project, server deplo
    | `FIREBASE_PROJECT_ID` | your project id |
    | `FIREBASE_API_KEY` | Web API key (Project settings > General) |
    | `FIREBASE_SENDER_ID` | Project number |
-   | `FIREBASE_STORAGE_BUCKET` | e.g. `<project-id>.firebasestorage.app` |
    | `FIREBASE_WEB_APP_ID` | the `appId` from step 1 |
    | `FIREBASE_SERVICE_ACCOUNT` | the whole JSON key file from step 4 |
 
+   If the server's address is not `https://ustara-barber-api.netlify.app`, add it under the **Variables** tab as `API_URL`.
+
 6. Actions tab > Build and deploy > **Run workflow**. A few minutes later the site is at `https://<project-id>.web.app` and the portal at `https://<project-id>.web.app/app/`.
-7. Put that link in your Instagram bio, WhatsApp Business profile and Google Business Profile, and set `WEB_PORTAL_URL` in ustara-app `functions/.env` so the nightly email has an "Open the owner portal" button.
+7. Put that link in your Instagram bio, WhatsApp Business profile and Google Business Profile, and set `WEB_PORTAL_URL` in Netlify so the nightly email has an "Open the owner portal" button.
 
 Without the secrets the workflow still builds (sample data) and keeps the result under the run's Artifacts, but does not deploy.
 
 ## Nightly report email
 
-Sent by the server in ustara-app (`functions/src/web.ts`) at 11 pm Pakistan time: today, the last 7 days and this month, each compared with the period before. Setup is section 13 of ustara-app `docs/SETUP.md` (a Gmail app password stored as a Firebase secret).
+Sent by the server in ustara-app (`functions/src/web.ts`) at 11 pm Pakistan time: today, the last 7 days and this month, each compared with the period before. Setup is section 14 of ustara-app `docs/SETUP.md` (a free Gmail app password stored in Netlify).
 
 ## Own domain later
 

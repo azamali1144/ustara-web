@@ -35,6 +35,8 @@ jobs:
       FIREBASE_WEB_APP_ID: ${{ secrets.FIREBASE_WEB_APP_ID }}
       FIREBASE_AUTH_DOMAIN: ${{ secrets.FIREBASE_AUTH_DOMAIN }}
       SITE_URL: ${{ vars.SITE_URL }}
+      # The USTARA server (ustara-app/functions on Netlify's free plan).
+      API_URL: ${{ vars.API_URL || 'https://ustara-barber-api.netlify.app' }}
       CAN_DEPLOY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' && secrets.FIREBASE_PROJECT_ID != '' }}
     steps:
       - uses: actions/checkout@v7
